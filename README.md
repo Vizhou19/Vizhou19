@@ -5,18 +5,22 @@ A self-taught Web / Front-End Developer based in United States.
 I'm currently working on:
 - ModernDex (Modern take of the Pokédex)
 - Next.JS Emmanuel Church Website
-- (WIP) A Redesigned Formula 1 Website.
+- (Work in Progress) A Redesigned Formula 1 Website.
 - (In 2027) A free Fantasy Football Trade Analyzer that takes real time data and AI
 
 Programming Languages I'm experienced in:
 - JavaScript
 - TypeScript
-- Next.JS
 - Python
 - HTML
 - CSS
 
-My favorite tools are Vite, Tailwind, Bootstrap, and AnimeJS.
+My favorite tools are:
+- Vite
+- Tailwind
+- Bootstrap
+- AnimeJS
+- NEXT.JS
 
 Fun fact:
   1. I'm a Dallas Sports Fan (Cowboys, Mavericks, Stars, and Texas Rangers) ⭐
